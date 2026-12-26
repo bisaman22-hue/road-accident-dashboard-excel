@@ -17,7 +17,15 @@ This project presents an interactive Excel dashboard for analyzing road accident
 - Road Type Analysis
 - Vehicle and Casualty Analysis
 - Donut and Bubble Chart Visualization
-    
+
+## Dataset Information
+- **Source:** Kaggle
+- **Dataset Type:** Demo / Practice Dataset
+- **Records:** Approximately 307,000 rows
+- **Features:** 21 columns
+
+**Disclaimer:** This dataset is manipulated demo data provided for practice and learning purposes. It does not represent real-time accident records or actual data from any organization. The analysis and insights presented in this project are based entirely on this sample dataset.
+
 ## Project File
 [View / Download Excel Dashboard]
 https://docs.google.com/spreadsheets/d/1RWPmztZp5HlYfz2RWc2VyWsxeQDKFf3a/edit?usp=sharing&ouid=102545280449651795569&rtpof=true&sd=true
