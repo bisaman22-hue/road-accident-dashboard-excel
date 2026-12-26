@@ -1,7 +1,7 @@
 # Road Accident Dashboard - Excel
 ## Dashboard Preview
 ![Road Accident Dashboard]
-(road-accident-dashboard.png)
+(Road-accident-dashboard.png)
 
 ## Project Overview
 This project presents an interactive Excel dashboard for analyzing road accident data and identifying important trends and patterns.
